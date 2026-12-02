@@ -1,0 +1,51 @@
+{
+  "name": "print-xray-cad",
+  "version": "1.0.0",
+  "description": "PrintXrayCAD — GPU 3D Printability X-Ray, Zero-Eval Parametric CAD Studio & Headless AI-to-CAD Quality Gate CLI",
+  "directories": {
+    "doc": "docs"
+  },
+  "bin": {
+    "print-xray": "./cli/print-xray.mjs"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "cli": "node cli/print-xray.mjs"
+  },
+  "keywords": [
+    "3d-printing",
+    "dfm",
+    "cad",
+    "stl",
+    "3mf",
+    "threejs",
+    "printability",
+    "overhang",
+    "ai-cad"
+  ],
+  "author": "PrintXrayCAD Contributors",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "fflate": "^0.8.3",
+    "lucide-react": "^1.86.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@types/three": "^0.187.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2"
+  }
+}
